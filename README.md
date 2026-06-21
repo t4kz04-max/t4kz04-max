@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm t4kz04-max
 
-<!--
-**t4kz04-max/t4kz04-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Student from Japan exploring AI, cognitive science, and human thought.
 
-Here are some ideas to get you started:
+I build tools for visualizing ideas, knowledge, and concepts.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+### Thought Space
+
+A 3D concept mapping tool for visualizing ideas and relationships.
+
+Built with:
+- React
+- TypeScript
+- Three.js
+- React Three Fiber
+
+### Linklet
+
+A tool currently in development.
+
+## Interests
+
+- Artificial Intelligence
+- Cognitive Science
+- Human-computer interaction
+- Knowledge representation
+- Philosophy of mind
