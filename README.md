@@ -2,6 +2,8 @@
 
 計算の答えに至るまでに、どの条件が効いていたのかを調べられるソフトウェアを作っています。数理最適化、言語処理、データ分析・可視化を中心に、ゲームや音響表現にも取り組んでいます。
 
+ポートフォリオ：**[takekazu-kobayashi.lolipop-now.app](https://takekazu-kobayashi.lolipop-now.app/)**（作品・クリエイティブ・受賞・活動）
+
 ## どこから読めるか
 
 - **[Meaning Compiler](https://github.com/t4kz04-max/meaning-compiler)** ｜ 集計表から言えることの範囲を調べます。[判定](https://github.com/t4kz04-max/meaning-compiler/blob/main/src/engine.ts) と [独立した検算](https://github.com/t4kz04-max/meaning-compiler/blob/main/src/verify.ts) を分けています。
